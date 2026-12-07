@@ -1,0 +1,159 @@
+
+/* STUDYMATE SHARED SIDEBAR */
+
+/* Main page layouts */
+.planner-layout,
+.dashboard-layout,
+.page-layout {
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    box-sizing: border-box;
+    background: #302544;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 22px 15px;
+    overflow-y: auto;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 10px 25px;
+}
+
+.sidebar-brand span {
+    font-size: 27px;
+}
+
+.sidebar-brand h2 {
+    font-size: 22px;
+    color: white;
+}
+
+.sidebar-navigation {
+    flex: 1;
+}
+
+.sidebar-group {
+    margin-bottom: 20px;
+}
+
+.sidebar-heading {
+    color: #b9aacd;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    margin: 12px 10px;
+}
+
+.sidebar-link,
+.sidebar-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 11px 12px;
+    margin: 3px 0;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #eee8f7;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.sidebar-link:hover,
+.sidebar-logout:hover {
+    background: #49385f;
+    color: white;
+}
+
+.sidebar-link.active {
+    background: #9272c5;
+    color: white;
+    font-weight: 600;
+}
+
+.sidebar-icon {
+    width: 23px;
+    font-size: 17px;
+    text-align: center;
+}
+
+.sidebar-bottom {
+    border-top: 1px solid #514362;
+    padding-top: 12px;
+    margin-top: 15px;
+}
+
+.sidebar-logout {
+    color: #ffb7bd;
+}
+
+.sidebar-logout:hover {
+    background: #603b50;
+}
+
+/* Page content beside the fixed sidebar */
+.planner-main,
+.dashboard-main,
+.page-main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Planner: use the full remaining screen width */
+.planner-layout {
+    display: block;
+}
+
+.planner-main {
+    display: block;
+    flex: none;
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar-navigation {
+        display: block;
+    }
+
+    .planner-layout,
+    .dashboard-layout,
+    .page-layout {
+        display: block;
+    }
+
+    .planner-main,
+    .dashboard-main,
+    .page-main {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+

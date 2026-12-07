@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Schedule | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="sidebar.css">
+
+    <script src="script.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SHARED SIDEBAR -->
+    <aside class="sidebar"></aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <div class="account-area">
+                <span id="accountName" class="account-name">
+                    👤 Student
+                </span>
+            </div>
+
+            <h1>📅 Smart Study Planner</h1>
+
+            <p>
+                Plan your time. Stay consistent. Achieve your goals.
+            </p>
+
+        </header>
+
+        <!-- CREATE STUDY PLAN -->
+        <section class="planner-box">
+
+            <h2>Create Your Study Plan</h2>
+
+            <form id="studyForm">
+
+                <label for="startTime">Study Start Time</label>
+                <input type="time" id="startTime" required>
+
+                <label for="endTime">Study End Time</label>
+                <input type="time" id="endTime" required>
+
+                <label for="subjects">Subjects to Study</label>
+                <input
+                    type="text"
+                    id="subjects"
+                    placeholder="Example: Python, DSA, Mathematics"
+                    required
+                >
+
+                <label for="studyHours">Daily Study Goal (hours)</label>
+                <input
+                    type="number"
+                    id="studyHours"
+                    min="1"
+                    max="12"
+                    value="3"
+                    required
+                >
+
+                <button type="submit">
+                    Generate My Study Plan
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- GENERATED TIMETABLE -->
+        <section class="schedule-result">
+
+            <h2>📝 Your Suggested Timetable</h2>
+
+            <div id="timetable">
+                <p>Your study plan will appear here.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+

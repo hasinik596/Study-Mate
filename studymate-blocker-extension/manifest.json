@@ -1,0 +1,42 @@
+{
+    "manifest_version": 3,
+    "name": "StudyMate Website Blocker",
+    "version": "1.1",
+    "description": "Blocks distracting websites during StudyMate Focus Mode.",
+
+    "permissions": [
+        "declarativeNetRequest",
+        "storage"
+    ],
+
+    "host_permissions": [
+        "*://*.instagram.com/*",
+        "*://*.youtube.com/*",
+        "*://youtu.be/*",
+        "*://*.youtube-nocookie.com/*",
+        "*://*.poki.com/*",
+        "*://*.crazygames.com/*",
+        "*://*.friv.com/*",
+        "*://*.miniclip.com/*",
+        "*://*.roblox.com/*",
+        "http://127.0.0.1/*",
+        "http://localhost/*"
+    ],
+
+    "background": {
+        "service_worker": "background.js"
+    },
+
+    "content_scripts": [
+        {
+            "matches": [
+                "http://127.0.0.1/*",
+                "http://localhost/*"
+            ],
+            "js": [
+                "bridge.js"
+            ],
+            "run_at": "document_start"
+        }
+    ]
+}

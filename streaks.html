@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Streaks | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="streaks.css">
+
+    <script src="streaks.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <!-- Main Content -->
+    <main class="page-main streak-main">
+
+        <header class="streak-header">
+            <div>
+                <h1>Study Streaks 🔥</h1>
+                <p>Small steps every day create big achievements.</p>
+            </div>
+
+            <div class="streak-welcome">
+                Welcome, <span id="accountName">Student</span>
+            </div>
+        </header>
+
+        <section class="streak-hero">
+            <div class="fire-icon">🔥</div>
+            <h2 id="currentStreak">0 Days</h2>
+            <p>Current Study Streak</p>
+            <span id="streakMessage">Start your streak today!</span>
+        </section>
+
+        <section class="streak-stats">
+
+            <div class="streak-card">
+                <span>🏆</span>
+                <h3 id="longestStreak">0</h3>
+                <p>Longest Streak</p>
+            </div>
+
+            <div class="streak-card">
+                <span>📅</span>
+                <h3 id="totalStudyDays">0</h3>
+                <p>Total Study Days</p>
+            </div>
+
+            <div class="streak-card">
+                <span>🎯</span>
+                <h3 id="weeklyDays">0 / 7</h3>
+                <p>This Week</p>
+            </div>
+
+        </section>
+
+        <section class="daily-goal">
+
+            <h2>Today's Study Goal</h2>
+            <p>Complete your daily study target to maintain your consistency.</p>
+
+            <div class="goal-display">
+
+                <div>
+                    <h3 id="todayMinutes">0 min</h3>
+                    <span>Studied today</span>
+                </div>
+
+                <div>
+                    <h3 id="goalMinutes">120 min</h3>
+                    <span>Daily target</span>
+                </div>
+
+            </div>
+
+            <div class="streak-progress-track">
+                <div id="goalProgress" class="streak-progress-fill"></div>
+            </div>
+
+            <p id="goalMessage">You can do it!</p>
+
+            <div class="study-input">
+                <label for="studyMinutes">Add study minutes</label>
+
+                <input
+                    type="number"
+                    id="studyMinutes"
+                    min="1"
+                    max="1440"
+                    placeholder="Example: 45"
+                >
+
+                <button id="addStudyTime">Add Study Time</button>
+            </div>
+
+            <div class="daily-target-setting">
+                <label for="dailyTarget">Daily target (minutes)</label>
+
+                <input
+                    type="number"
+                    id="dailyTarget"
+                    min="1"
+                    max="1440"
+                    value="120"
+                >
+
+                <button id="saveTarget">Update Goal</button>
+            </div>
+
+        </section>
+
+        <section class="weekly-section">
+            <h2>This Week's Activity</h2>
+            <p>Your study consistency throughout the week.</p>
+
+            <div id="weeklyActivity" class="weekly-activity"></div>
+        </section>
+
+        <section class="streak-calendar-section">
+
+            <h2>Study History</h2>
+            <p>Your completed study days this month.</p>
+
+            <div class="streak-calendar-heading">
+                <button id="previousMonth">←</button>
+                <h3 id="calendarMonth"></h3>
+                <button id="nextMonth">→</button>
+            </div>
+
+            <div id="streakCalendar" class="streak-calendar"></div>
+
+            <div class="calendar-legend">
+                <span class="legend-dot studied"></span>
+                Studied
+
+                <span class="legend-dot missed"></span>
+                No study recorded
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

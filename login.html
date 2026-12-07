@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Login</title>
+    <link rel="stylesheet" href="login.css">
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+    <main class="login-page">
+        <section class="login-card">
+
+            <h1>📚 StudyMate</h1>
+            <p class="login-subtitle">Your journey to better learning starts here.</p>
+
+            <div class="auth-tabs">
+                <button type="button" id="loginTab" class="auth-tab active">
+                    Login
+                </button>
+
+                <button type="button" id="signupTab" class="auth-tab">
+                    Create Account
+                </button>
+            </div>
+
+            <form id="loginForm">
+                <h2>Welcome Back!</h2>
+                <p>Log in to continue your study journey.</p>
+
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="auth-submit">
+                    Login to StudyMate
+                </button>
+            </form>
+
+            <form id="signupForm" class="hidden">
+                <h2>Create Your Account</h2>
+                <p>Let's set up your personal study space.</p>
+
+                <label for="studentName">Student Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="signupEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="signupPassword">Create Password</label>
+                <input
+                    type="password"
+                    id="signupPassword"
+                    placeholder="Create a password"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit" class="auth-submit">
+                    Create My Account
+                </button>
+            </form>
+
+            <p id="authMessage" class="auth-message"></p>
+
+            <p class="login-footer">
+                Made with 💜 for students who dream big.
+            </p>
+
+        </section>
+    </main>
+
+</body>
+</html>

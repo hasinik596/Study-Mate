@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards & Achievements | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="rewards.css">
+
+    <script src="rewards.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <!-- Main Content -->
+    <main class="page-main rewards-main">
+
+        <header class="rewards-header">
+            <div>
+                <h1>Rewards & Achievements 🏆</h1>
+                <p>Every small step deserves recognition. Keep going!</p>
+            </div>
+
+            <div class="rewards-account">
+                Welcome, <span id="accountName">Student</span>
+            </div>
+        </header>
+
+        <section class="rewards-hero">
+            <div class="trophy-icon">🏆</div>
+            <h2>Your progress deserves a reward!</h2>
+            <p>Complete your study activities and collect points and badges.</p>
+        </section>
+
+        <section class="reward-overview">
+
+            <div class="reward-card">
+                <span>⭐</span>
+                <h2 id="totalPoints">0</h2>
+                <p>Total Study Points</p>
+            </div>
+
+            <div class="reward-card">
+                <span>🎖️</span>
+                <h2 id="totalBadges">0</h2>
+                <p>Badges Earned</p>
+            </div>
+
+            <div class="reward-card">
+                <span>📚</span>
+                <h2 id="totalSessions">0</h2>
+                <p>Focus Sessions</p>
+            </div>
+
+        </section>
+
+        <section class="level-section">
+            <h2>Your Study Level</h2>
+
+            <div class="level-information">
+                <div>
+                    <span id="levelName">Beginner</span>
+                    <p id="levelDescription">
+                        Your learning journey starts here!
+                    </p>
+                </div>
+
+                <span id="levelNumber">Level 1</span>
+            </div>
+
+            <div class="level-progress-track">
+                <div id="levelProgress"></div>
+            </div>
+
+            <p id="levelProgressText">
+                0 points towards your next level
+            </p>
+        </section>
+
+        <section class="badges-section">
+            <h2>Achievement Badges</h2>
+            <p>Earn badges by reaching study milestones.</p>
+
+            <div class="badges-grid" id="badgesGrid"></div>
+        </section>
+
+        <section class="reward-history">
+            <h2>Recent Achievements</h2>
+            <div id="achievementHistory"></div>
+        </section>
+
+        <section class="reward-rules">
+            <h2>How to Earn Points 💡</h2>
+
+            <div class="reward-rule">
+                <span>⏱️</span>
+                <div>
+                    <h3>Complete a Focus Session</h3>
+                    <p>Earn 10 points for each completed session.</p>
+                </div>
+            </div>
+
+            <div class="reward-rule">
+                <span>📝</span>
+                <div>
+                    <h3>Complete a Study Task</h3>
+                    <p>Earn 5 points for each completed task.</p>
+                </div>
+            </div>
+
+            <div class="reward-rule">
+                <span>🎓</span>
+                <div>
+                    <h3>Complete a Revision Topic</h3>
+                    <p>Earn 5 points for each completed exam topic.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

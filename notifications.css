@@ -1,0 +1,233 @@
+
+/* STUDYMATE NOTIFICATION CENTER */
+
+#studyMateNotificationCenter {
+    position: fixed;
+    top: 85px;
+    right: 25px;
+    z-index: 2000;
+    font-family: inherit;
+}
+
+#notificationBell {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #352b45;
+    font-size: 21px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(40, 25, 65, 0.12);
+}
+
+#notificationCount {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #e34f70;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.notification-panel {
+    display: none;
+    position: absolute;
+    top: 58px;
+    right: 0;
+    width: 350px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 18px;
+    border-radius: 16px;
+    background: white;
+    color: #352b45;
+    box-shadow: 0 8px 30px rgba(40, 25, 65, 0.18);
+    border: 1px solid #eee7f5;
+}
+
+.notification-panel.show {
+    display: block;
+}
+
+.notification-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.notification-panel-header h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.notification-panel-header button {
+    border: none;
+    background: transparent;
+    font-size: 19px;
+    cursor: pointer;
+    color: #81778e;
+}
+
+#enableBrowserNotifications,
+#saveReminder,
+#clearNotifications {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 9px;
+    background: #8968bd;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.custom-reminder {
+    margin: 15px 0;
+    padding: 15px;
+    background: #f7f3fc;
+    border-radius: 12px;
+}
+
+.custom-reminder h4 {
+    margin: 0 0 12px;
+    font-size: 15px;
+}
+
+.custom-reminder input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 9px 0;
+    padding: 11px;
+    border: 1px solid #e5deef;
+    border-radius: 8px;
+    background: white;
+    color: #352b45;
+    font: inherit;
+}
+
+.notification-list {
+    margin-top: 12px;
+}
+
+.notification-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee9f3;
+}
+
+.notification-item.read {
+    opacity: 0.6;
+}
+
+.notification-item strong {
+    font-size: 14px;
+}
+
+.notification-item p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #756b82;
+}
+
+.notification-item small {
+    font-size: 11px;
+    color: #958ba1;
+}
+
+.mark-notification-read {
+    flex-shrink: 0;
+    padding: 6px 8px;
+    border: none;
+    border-radius: 7px;
+    background: #eee7f8;
+    color: #7654a5;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.mark-notification-read:disabled {
+    cursor: default;
+}
+
+.no-notifications {
+    padding: 18px 0;
+    text-align: center;
+    color: #958ba1;
+    font-size: 14px;
+}
+
+#clearNotifications {
+    background: #f3e9ed;
+    color: #a64d64;
+    margin-top: 15px;
+}
+
+/* DARK THEME */
+
+body.dark-theme #notificationBell {
+    background: #30263e;
+    color: white;
+}
+
+body.dark-theme .notification-panel {
+    background: #30263e;
+    color: #f5efff;
+    border-color: #514365;
+}
+
+body.dark-theme .custom-reminder {
+    background: #211b2c;
+}
+
+body.dark-theme .custom-reminder input {
+    background: #30263e;
+    color: white;
+    border-color: #514365;
+}
+
+body.dark-theme .notification-item {
+    border-color: #514365;
+}
+
+body.dark-theme .notification-item p {
+    color: #c5b8d6;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    #studyMateNotificationCenter {
+        top: 85px;
+        right: 14px;
+    }
+
+    .notification-panel {
+        position: fixed;
+        top: 145px;
+        right: 10px;
+        width: calc(100vw - 56px);
+        max-width: 350px;
+    }
+}
+

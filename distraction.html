@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distraction Blocker | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="distraction.css">
+
+    <script src="distraction.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <aside class="sidebar"></aside>
+
+    <main class="page-main distraction-main">
+
+        <header class="distraction-header">
+            <div>
+                <h1>Distraction Blocker 🛡️</h1>
+                <p>Protect your study time. Stay focused on your goals.</p>
+            </div>
+
+            <div class="distraction-account">
+                Welcome, <span id="accountName">Student</span>
+            </div>
+        </header>
+
+        <section class="focus-banner">
+            <div class="focus-banner-icon">🎯</div>
+
+            <h2 id="focusStatus">You're in control!</h2>
+
+            <p id="focusDescription">
+                Prepare yourself for a distraction-free study session.
+            </p>
+
+            <button id="focusToggle">Start Focus Mode</button>
+
+            <p id="extensionStatus" class="extension-status">
+                Connect the StudyMate Chrome extension to block websites.
+            </p>
+        </section>
+
+        <section class="distraction-stats">
+
+            <div class="distraction-stat-card">
+                <span>⏱️</span>
+                <h3 id="focusSessions">0</h3>
+                <p>Focus Sessions</p>
+            </div>
+
+            <div class="distraction-stat-card">
+                <span>🌐</span>
+                <h3 id="distractionCount">0</h3>
+                <p>Distractions Listed</p>
+            </div>
+
+            <div class="distraction-stat-card">
+                <span>⭐</span>
+                <h3 id="focusMinutes">0</h3>
+                <p>Focus Minutes</p>
+            </div>
+
+        </section>
+
+        <section class="focus-timer-card">
+            <h2>Focus Timer</h2>
+            <p>Choose a duration for your study session.</p>
+
+            <div class="focus-duration-options">
+
+                <button class="duration-option active" data-minutes="25">
+                    25 min
+                </button>
+
+                <button class="duration-option" data-minutes="45">
+                    45 min
+                </button>
+
+                <button class="duration-option" data-minutes="60">
+                    60 min
+                </button>
+
+            </div>
+
+            <div id="focusTimerDisplay">25:00</div>
+
+            <div class="focus-timer-controls">
+                <button id="timerStart">Start</button>
+                <button id="timerPause">Pause</button>
+                <button id="timerReset">Reset</button>
+            </div>
+
+            <p id="timerMessage">Ready when you are!</p>
+        </section>
+
+        <section class="blocked-sites-section">
+            <h2>🚫 Websites Blocked During Focus Mode</h2>
+
+            <p>
+                These websites will be blocked across your Chrome tabs
+                while Focus Mode is active.
+            </p>
+
+            <div class="blocked-sites-grid">
+
+                <div class="blocked-site">
+                    <span>📸</span>
+                    <div>
+                        <strong>Instagram</strong>
+                        <small>Social media</small>
+                    </div>
+                </div>
+
+                <div class="blocked-site">
+                    <span>▶️</span>
+                    <div>
+                        <strong>YouTube</strong>
+                        <small>Video platform</small>
+                    </div>
+                </div>
+
+                <div class="blocked-site">
+                    <span>🎮</span>
+                    <div>
+                        <strong>Online Games</strong>
+                        <small>Selected gaming websites</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="blocked-sites-note">
+                Blocking applies to the websites configured in the extension.
+                It does not block every website or desktop application.
+            </p>
+        </section>
+
+        <section class="distraction-list-section">
+            <h2>My Distraction List</h2>
+            <p>Add websites or activities that usually distract you.</p>
+
+            <form id="distractionForm">
+                <input
+                    type="text"
+                    id="distractionName"
+                    placeholder="Example: Social media, Gaming..."
+                    required
+                >
+
+                <button type="submit">+ Add</button>
+            </form>
+
+            <div id="distractionList"></div>
+        </section>
+
+        <section class="focus-tips">
+            <h2>Focus Tips 💡</h2>
+
+            <ul>
+                <li>Keep your phone away during study sessions.</li>
+                <li>Study one subject at a time.</li>
+                <li>Take short breaks between sessions.</li>
+                <li>Keep your study space organized.</li>
+                <li>Set a small goal before starting.</li>
+            </ul>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

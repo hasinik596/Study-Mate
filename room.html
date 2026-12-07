@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Study Room | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="room.css">
+
+    <script src="room.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <!-- Main Content -->
+    <main class="page-main room-main">
+
+        <header class="room-header">
+            <div>
+                <p class="eyebrow">STUDY TOGETHER, ACHIEVE TOGETHER</p>
+                <h1>Virtual Study Room</h1>
+                <p class="subtitle">Create your own peaceful space to focus and study.</p>
+            </div>
+
+            <div class="room-header-icon">📚</div>
+        </header>
+
+        <section class="room-notice">
+            <span>💡</span>
+            <p>This is your personal study room preview. Live friends, invitations and group chat can be added in a future version.</p>
+        </section>
+
+        <!-- Room Setup -->
+        <section class="room-setup card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Create Your Study Room</h2>
+                    <p>Choose a room name and the subject you want to study.</p>
+                </div>
+
+                <span class="section-icon">🏡</span>
+            </div>
+
+            <form id="roomForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="roomName">Room Name</label>
+                        <input
+                            type="text"
+                            id="roomName"
+                            placeholder="Example: Exam Preparation Room"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="roomSubject">Choose Subject</label>
+
+                        <select id="roomSubject" required>
+                            <option value="">Select a subject</option>
+                            <option>Mathematics</option>
+                            <option>Computer Science</option>
+                            <option>Physics</option>
+                            <option>Chemistry</option>
+                            <option>English</option>
+                            <option>Biology</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Create Study Room
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Active Room -->
+        <section class="active-room card" id="activeRoom">
+
+            <div class="room-title-row">
+                <div>
+                    <span class="room-status">
+                        <span class="status-dot"></span>
+                        YOUR ROOM
+                    </span>
+
+                    <h2 id="displayRoomName">My Study Room</h2>
+                    <p id="displayRoomSubject">Choose a subject to get started</p>
+                </div>
+
+                <div class="room-avatar">🎓</div>
+            </div>
+
+            <div class="room-info-grid">
+
+                <div class="room-info">
+                    <span>👤</span>
+                    <div>
+                        <strong>1</strong>
+                        <small>Local participant</small>
+                    </div>
+                </div>
+
+                <div class="room-info">
+                    <span>📖</span>
+                    <div>
+                        <strong id="roomSubjectInfo">Not selected</strong>
+                        <small>Current subject</small>
+                    </div>
+                </div>
+
+                <div class="room-info">
+                    <span>⏳</span>
+                    <div>
+                        <strong id="roomStatus">Not started</strong>
+                        <small>Session status</small>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="room-content-grid">
+
+            <!-- Study Timer -->
+            <section class="timer-card card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Study Timer</h2>
+                        <p>Stay focused and make every minute count.</p>
+                    </div>
+
+                    <span class="section-icon">⏰</span>
+                </div>
+
+                <div class="timer-options">
+                    <button class="time-option selected" data-minutes="25">25 min</button>
+                    <button class="time-option" data-minutes="45">45 min</button>
+                    <button class="time-option" data-minutes="60">60 min</button>
+                </div>
+
+                <div class="timer-circle">
+                    <div>
+                        <h3 id="timerDisplay">25:00</h3>
+                        <p id="timerLabel">Ready to focus?</p>
+                    </div>
+                </div>
+
+                <div class="timer-progress">
+                    <div id="timerProgress"></div>
+                </div>
+
+                <div class="timer-buttons">
+                    <button id="startRoomTimer" class="primary-btn">Start</button>
+                    <button id="pauseRoomTimer" class="secondary-btn">Pause</button>
+                    <button id="resetRoomTimer" class="secondary-btn">Reset</button>
+                </div>
+
+            </section>
+
+            <!-- Study Goals -->
+            <section class="goal-card card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Today's Study Goal</h2>
+                        <p>Decide what you want to complete.</p>
+                    </div>
+
+                    <span class="section-icon">🎯</span>
+                </div>
+
+                <form id="roomGoalForm" class="goal-form">
+                    <input
+                        type="text"
+                        id="roomGoalInput"
+                        placeholder="Enter your study goal..."
+                        required
+                    >
+
+                    <button type="submit" class="primary-btn">
+                        Add Goal
+                    </button>
+                </form>
+
+                <div id="roomGoalList" class="room-goal-list">
+                    <p class="empty-message">
+                        No goals added yet. Add your first goal!
+                    </p>
+                </div>
+
+                <div class="goal-summary">
+                    <span>Goals completed</span>
+                    <strong id="goalProgress">0 / 0</strong>
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Room History -->
+        <section class="room-history card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Room Sessions</h2>
+                    <p>Your completed study sessions appear here.</p>
+                </div>
+
+                <span class="section-icon">📊</span>
+            </div>
+
+            <div class="session-stats">
+
+                <div>
+                    <strong id="totalRoomSessions">0</strong>
+                    <span>Sessions completed</span>
+                </div>
+
+                <div>
+                    <strong id="totalRoomMinutes">0 min</strong>
+                    <span>Total study time</span>
+                </div>
+
+            </div>
+
+            <div id="roomHistoryList" class="room-history-list">
+                <p class="empty-message">
+                    Your study history will appear here after your first session.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

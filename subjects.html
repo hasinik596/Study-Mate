@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Subjects | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="sidebar.css">
+
+    <script src="script.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SHARED SIDEBAR -->
+    <aside class="sidebar"></aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <div class="account-area">
+                <span id="accountName" class="account-name">
+                    👤 Student
+                </span>
+            </div>
+
+            <h1>📖 My Subjects</h1>
+
+            <p>
+                Organize your subjects and track your chapter progress.
+            </p>
+
+        </header>
+
+        <!-- ADD SUBJECT -->
+        <section class="planner-box">
+
+            <h2>Add a New Subject</h2>
+
+            <form id="subjectForm">
+
+                <label for="subjectName">Subject Name</label>
+
+                <input
+                    type="text"
+                    id="subjectName"
+                    placeholder="Example: Python"
+                    required
+                >
+
+                <label for="totalChapters">Total Chapters</label>
+
+                <input
+                    type="number"
+                    id="totalChapters"
+                    min="1"
+                    placeholder="Enter total chapters"
+                    required
+                >
+
+                <label for="completedChapters">Completed Chapters</label>
+
+                <input
+                    type="number"
+                    id="completedChapters"
+                    min="0"
+                    placeholder="Enter completed chapters"
+                    required
+                >
+
+                <button type="submit">Add Subject</button>
+
+            </form>
+
+        </section>
+
+        <!-- SUBJECT LIST -->
+        <section class="schedule-result">
+
+            <h2>📚 Your Subjects</h2>
+
+            <div id="subjectList">
+                No subjects added yet.
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+

@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Work | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="pomodoro.css">
+
+    <script src="pomodoro.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <main class="page-main pomodoro-main">
+
+        <header class="pomodoro-header">
+            <div>
+                <p class="eyebrow">FOCUS. WORK. ACHIEVE.</p>
+                <h1>Pomodoro & Deep Work</h1>
+                <p class="subtitle">Give your attention to one task at a time.</p>
+            </div>
+            <div class="pomodoro-icon">⏳</div>
+        </header>
+
+        <!-- Focus Statistics -->
+        <section class="pomodoro-stats">
+
+            <div class="pomodoro-stat">
+                <span>🎯</span>
+                <div>
+                    <h2 id="todaySessions">0</h2>
+                    <p>Sessions today</p>
+                </div>
+            </div>
+
+            <div class="pomodoro-stat">
+                <span>⏱️</span>
+                <div>
+                    <h2 id="todayMinutes">0</h2>
+                    <p>Focus minutes today</p>
+                </div>
+            </div>
+
+            <div class="pomodoro-stat">
+                <span>🔥</span>
+                <div>
+                    <h2 id="totalSessions">0</h2>
+                    <p>Total sessions</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Pomodoro Workspace -->
+        <section class="pomodoro-workspace">
+
+            <div class="timer-card">
+
+                <p class="timer-label" id="timerMode">FOCUS SESSION</p>
+
+                <div class="timer-circle">
+                    <div class="timer-content">
+                        <h2 id="pomodoroTimer">25:00</h2>
+                        <p id="timerStatus">Ready to focus?</p>
+                    </div>
+                </div>
+
+                <div class="timer-modes">
+                    <button class="mode-btn active" data-minutes="25" data-mode="focus">
+                        Focus 25
+                    </button>
+
+                    <button class="mode-btn" data-minutes="45" data-mode="focus">
+                        Focus 45
+                    </button>
+
+                    <button class="mode-btn" data-minutes="60" data-mode="focus">
+                        Focus 60
+                    </button>
+
+                    <button class="mode-btn" data-minutes="5" data-mode="break">
+                        Break 5
+                    </button>
+                </div>
+
+                <div class="timer-controls">
+                    <button id="startPomodoro" class="start-btn">
+                        Start Focus
+                    </button>
+
+                    <button id="resetPomodoro" class="reset-btn">
+                        Reset
+                    </button>
+                </div>
+
+                <p class="timer-note">
+                    Keep this tab open while your timer runs.
+                </p>
+
+            </div>
+
+            <!-- Deep Work Task -->
+            <div class="deep-work-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Deep Work Session</h2>
+                        <p>Decide what deserves your attention.</p>
+                    </div>
+                    <span>🧠</span>
+                </div>
+
+                <form id="deepWorkForm">
+
+                    <label for="deepWorkTask">What are you working on?</label>
+                    <input
+                        type="text"
+                        id="deepWorkTask"
+                        placeholder="Example: Complete AI Unit 1"
+                        required
+                    >
+
+                    <label for="deepWorkSubject">Subject</label>
+                    <input
+                        type="text"
+                        id="deepWorkSubject"
+                        placeholder="Example: Artificial Intelligence"
+                    >
+
+                    <button type="submit">Set My Focus Task</button>
+
+                </form>
+
+                <div class="current-task">
+                    <p>CURRENT FOCUS TASK</p>
+                    <h3 id="currentTaskName">No task selected</h3>
+                    <span id="currentTaskSubject">Choose a task to begin.</span>
+                </div>
+
+                <div class="focus-reminder">
+                    <span>💡</span>
+                    <p>Try to work on one task at a time. Small focused sessions can make big tasks easier.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Focus Session History -->
+        <section class="pomodoro-history">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Focus Sessions</h2>
+                    <p>Your completed sessions on this device.</p>
+                </div>
+                <span>📋</span>
+            </div>
+
+            <div id="pomodoroHistory">
+                <p class="history-empty">
+                    Your completed sessions will appear here.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

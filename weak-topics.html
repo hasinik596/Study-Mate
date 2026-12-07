@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weak Topic Detector | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="weak-topics.css">
+
+    <script src="weak-topics.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <main class="page-main weak-main">
+
+        <header class="weak-header">
+            <div>
+                <p class="eyebrow">STUDY SMARTER, NOT HARDER</p>
+                <h1>Weak Topic Detector</h1>
+                <p class="subtitle">Find the topics that need more attention and improve your performance.</p>
+            </div>
+            <div class="header-icon">🎯</div>
+        </header>
+
+        <section class="weak-banner">
+            <span>💡</span>
+            <p>Enter your practice scores honestly. StudyMate will highlight topics that may need extra revision.</p>
+        </section>
+
+        <section class="weak-stats">
+
+            <div class="stat-card">
+                <span>📚</span>
+                <div>
+                    <h2 id="totalTopics">0</h2>
+                    <p>Topics tracked</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span>⚠️</span>
+                <div>
+                    <h2 id="weakCount">0</h2>
+                    <p>Need revision</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span>⭐</span>
+                <div>
+                    <h2 id="strongCount">0</h2>
+                    <p>Strong topics</p>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span>📈</span>
+                <div>
+                    <h2 id="averageScore">0%</h2>
+                    <p>Average score</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Add Practice Result -->
+        <section class="add-topic-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Add Your Practice Result</h2>
+                    <p>Record a topic and the score you received.</p>
+                </div>
+                <span>📝</span>
+            </div>
+
+            <form id="topicForm">
+
+                <div class="topic-form-grid">
+
+                    <div class="form-group">
+                        <label for="topicSubject">Subject</label>
+                        <input
+                            type="text"
+                            id="topicSubject"
+                            placeholder="Example: Mathematics"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topicName">Topic Name</label>
+                        <input
+                            type="text"
+                            id="topicName"
+                            placeholder="Example: Probability"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topicScore">Your Score (%)</label>
+                        <input
+                            type="number"
+                            id="topicScore"
+                            min="0"
+                            max="100"
+                            placeholder="Example: 45"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Analyze Topic
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Topic Performance -->
+        <section class="analysis-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Topic Performance</h2>
+                    <p>Your topics categorized according to practice scores.</p>
+                </div>
+
+                <select id="topicFilter">
+                    <option value="all">All Topics</option>
+                    <option value="weak">Needs Revision</option>
+                    <option value="average">Needs Practice</option>
+                    <option value="strong">Strong Topics</option>
+                </select>
+            </div>
+
+            <div id="topicList" class="topic-list">
+                <div class="empty-state">
+                    <span>📖</span>
+                    <h3>No topics added yet</h3>
+                    <p>Add your first practice result to see your analysis.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Revision Recommendations -->
+        <section class="revision-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your Revision Recommendations</h2>
+                    <p>Suggestions based on the scores you entered.</p>
+                </div>
+                <span>💜</span>
+            </div>
+
+            <div id="revisionSuggestions" class="suggestion-list">
+                <p class="empty-state-text">
+                    Your revision suggestions will appear here after you add topics.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

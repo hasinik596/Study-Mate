@@ -1,0 +1,356 @@
+
+.revision-main {
+    padding: 35px;
+    max-width: 1500px;
+}
+
+.revision-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #8b70c8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.revision-header h1 {
+    color: #352b45;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #81788d;
+    font-size: 14px;
+}
+
+.revision-header-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+    background: #eee7ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.revision-banner {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #f0edff;
+    color: #65558a;
+    padding: 15px 18px;
+    border-radius: 13px;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.revision-banner span {
+    font-size: 18px;
+}
+
+.revision-banner p {
+    margin: 0;
+}
+
+.revision-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.revision-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: white;
+    border: 1px solid #eee9f5;
+    border-radius: 15px;
+    padding: 18px;
+    box-shadow: 0 5px 20px rgba(67, 48, 94, 0.04);
+}
+
+.revision-stat-card > span {
+    width: 43px;
+    height: 43px;
+    background: #f2edff;
+    border-radius: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+}
+
+.revision-stat-card h2 {
+    color: #554271;
+    font-size: 22px;
+}
+
+.revision-stat-card p {
+    color: #968da1;
+    font-size: 11px;
+}
+
+.revision-form-card,
+.revision-tasks-card,
+.revision-progress-card {
+    background: white;
+    border: 1px solid #eee9f5;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(67, 48, 94, 0.04);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    color: #392e4a;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: #91899b;
+    font-size: 13px;
+}
+
+.section-heading > span {
+    font-size: 25px;
+}
+
+.revision-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #51465f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+#revisionFilter {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #e5deef;
+    border-radius: 10px;
+    background: #fcfbff;
+    color: #392e4a;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+#revisionFilter:focus {
+    border-color: #9b82d5;
+}
+
+.revision-primary-btn {
+    background: #8064bd;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.revision-primary-btn:hover {
+    background: #6d51a9;
+}
+
+#revisionFilter {
+    width: auto;
+    min-width: 140px;
+}
+
+.revision-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.revision-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border: 1px solid #eee9f5;
+    background: #fcfbfe;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.revision-item > input {
+    width: 17px;
+    height: 17px;
+    accent-color: #8064bd;
+    cursor: pointer;
+}
+
+.revision-item-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.revision-item-details h3 {
+    color: #51445f;
+    font-size: 14px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.revision-item-details p {
+    color: #958ba1;
+    font-size: 11px;
+}
+
+.revision-item.completed h3 {
+    text-decoration: line-through;
+    color: #a49bad;
+}
+
+.revision-priority {
+    display: inline-block;
+    margin-top: 7px;
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.priority-high {
+    background: #fff0ee;
+    color: #c16d60;
+}
+
+.priority-medium {
+    background: #fff6e7;
+    color: #b48742;
+}
+
+.priority-low {
+    background: #eaf7ee;
+    color: #4c9663;
+}
+
+.revision-delete {
+    border: none;
+    background: transparent;
+    color: #b16c7c;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.revision-empty {
+    text-align: center;
+    padding: 35px 15px;
+    color: #a198ad;
+}
+
+.revision-empty span {
+    font-size: 35px;
+}
+
+.revision-empty h3 {
+    color: #665878;
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.revision-empty p {
+    font-size: 13px;
+}
+
+.overall-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    color: #81768f;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.overall-progress-heading strong {
+    color: #7259a8;
+}
+
+.overall-progress-track {
+    height: 10px;
+    background: #eee9f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.overall-progress-track div {
+    width: 0%;
+    height: 100%;
+    background: #9277cc;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+@media (max-width: 950px) {
+    .revision-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .revision-main {
+        padding: 24px 16px;
+    }
+
+    .revision-header h1 {
+        font-size: 24px;
+    }
+
+    .revision-header-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .revision-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .revision-form-card,
+    .revision-tasks-card,
+    .revision-progress-card {
+        padding: 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+    }
+
+    #revisionFilter {
+        min-width: 110px;
+    }
+}

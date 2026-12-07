@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Revision Planner | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="revision.css">
+
+    <script src="revision.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <main class="page-main revision-main">
+
+        <header class="revision-header">
+            <div>
+                <p class="eyebrow">SMALL STEPS, STRONGER MEMORY</p>
+                <h1>Daily Revision Planner</h1>
+                <p class="subtitle">Organize your revision and keep track of every topic you complete.</p>
+            </div>
+            <div class="revision-header-icon">📅</div>
+        </header>
+
+        <section class="revision-banner">
+            <span>💡</span>
+            <p>Regular revision helps you revisit concepts and notice what needs more practice.</p>
+        </section>
+
+        <!-- Revision Statistics -->
+        <section class="revision-stats">
+
+            <div class="revision-stat-card">
+                <span>📚</span>
+                <div>
+                    <h2 id="revisionTotal">0</h2>
+                    <p>Total topics</p>
+                </div>
+            </div>
+
+            <div class="revision-stat-card">
+                <span>⏳</span>
+                <div>
+                    <h2 id="revisionPending">0</h2>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="revision-stat-card">
+                <span>✅</span>
+                <div>
+                    <h2 id="revisionCompleted">0</h2>
+                    <p>Completed</p>
+                </div>
+            </div>
+
+            <div class="revision-stat-card">
+                <span>📈</span>
+                <div>
+                    <h2 id="revisionPercentage">0%</h2>
+                    <p>Progress</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Add Revision Topic -->
+        <section class="revision-form-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Add Revision Topic</h2>
+                    <p>Plan what you want to revise.</p>
+                </div>
+                <span>📝</span>
+            </div>
+
+            <form id="revisionForm">
+
+                <div class="revision-form-grid">
+
+                    <div class="form-group">
+                        <label for="revisionSubject">Subject</label>
+                        <input
+                            type="text"
+                            id="revisionSubject"
+                            placeholder="Example: Mathematics"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="revisionTopic">Topic</label>
+                        <input
+                            type="text"
+                            id="revisionTopic"
+                            placeholder="Example: Probability"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="revisionDate">Revision Date</label>
+                        <input
+                            type="date"
+                            id="revisionDate"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="revisionPriority">Priority</label>
+                        <select id="revisionPriority">
+                            <option value="high">High</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="low">Low</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="revision-primary-btn">
+                    Add to Revision Plan
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Revision Topics -->
+        <section class="revision-tasks-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Revision Topics</h2>
+                    <p>View and update your planned revision tasks.</p>
+                </div>
+
+                <select id="revisionFilter">
+                    <option value="all">All Topics</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                    <option value="today">Due Today</option>
+                </select>
+            </div>
+
+            <div id="revisionList" class="revision-list">
+                <div class="revision-empty">
+                    <span>📖</span>
+                    <h3>No revision topics yet</h3>
+                    <p>Add a topic to start building your revision plan.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Overall Progress -->
+        <section class="revision-progress-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Overall Revision Progress</h2>
+                    <p>See how much of your planned revision is complete.</p>
+                </div>
+                <span>🌟</span>
+            </div>
+
+            <div class="overall-progress-heading">
+                <span>Completed topics</span>
+                <strong id="overallProgressText">0 / 0</strong>
+            </div>
+
+            <div class="overall-progress-track">
+                <div id="overallProgressBar"></div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

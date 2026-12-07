@@ -1,0 +1,165 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate | Analytics</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="analytics.css">
+
+    <script src="script.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+    <script src="analytics.js" defer></script>
+</head>
+
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <!-- Main Content -->
+    <main class="page-main main-content analytics-page">
+
+        <header class="dashboard-header">
+
+            <h1>📊 My Analytics</h1>
+
+            <p>
+                Track your learning journey and celebrate your progress!
+            </p>
+
+            <div class="account-area">
+                <span id="accountName" class="account-name">
+                    👤 Student
+                </span>
+            </div>
+
+        </header>
+
+        <!-- Overview Cards -->
+        <section class="analytics-stats">
+
+            <div class="analytics-card">
+                <span>🎯</span>
+                <h2 id="totalSessions">0</h2>
+                <p>Focus Sessions</p>
+            </div>
+
+            <div class="analytics-card">
+                <span>📚</span>
+                <h2 id="totalSubjects">0</h2>
+                <p>Subjects Tracked</p>
+            </div>
+
+            <div class="analytics-card">
+                <span>✅</span>
+                <h2 id="completedTasks">0</h2>
+                <p>Tasks Completed</p>
+            </div>
+
+            <div class="analytics-card">
+                <span>📈</span>
+                <h2 id="overallProgress">0%</h2>
+                <p>Chapter Progress</p>
+            </div>
+
+        </section>
+
+        <!-- Subject Progress -->
+        <section class="analytics-section">
+
+            <h2>📖 Subject-wise Progress</h2>
+
+            <p>
+                See how much of each subject you have completed.
+            </p>
+
+            <div id="subjectAnalytics">
+                Loading subject progress...
+            </div>
+
+        </section>
+
+        <!-- Task Progress -->
+        <section class="analytics-section">
+
+            <h2>✅ Goals & Tasks Overview</h2>
+
+            <p>
+                Check your completed and pending tasks.
+            </p>
+
+            <div class="task-stats">
+
+                <div>
+                    <h3 id="completedTaskCount">0</h3>
+                    <p>Completed</p>
+                </div>
+
+                <div>
+                    <h3 id="pendingTaskCount">0</h3>
+                    <p>Pending</p>
+                </div>
+
+            </div>
+
+            <div class="task-progress-track">
+                <div id="taskProgressFill"></div>
+            </div>
+
+            <p id="taskProgressText">
+                0% of tasks completed
+            </p>
+
+        </section>
+
+        <!-- Focus Progress -->
+        <section class="analytics-section focus-analytics">
+
+            <h2>🎯 Focus Performance</h2>
+
+            <div class="focus-summary">
+
+                <div>
+                    <h2 id="focusTotal">0</h2>
+                    <p>Total Completed Focus Sessions</p>
+                </div>
+
+            </div>
+
+            <p id="focusMessage">
+                Start your first focus session and build your consistency!
+            </p>
+
+            <a href="focus.html" class="analytics-link">
+                Go to Focus Zone →
+            </a>
+
+        </section>
+
+        <!-- Motivation -->
+        <section class="analytics-section motivation-box">
+
+            <h2>💜 Keep Going!</h2>
+
+            <p>
+                Every chapter completed, every task finished and
+                every focus session brings you closer to your goals.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

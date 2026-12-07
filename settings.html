@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="settings.css">
+
+    <script src="settings.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <aside class="sidebar"></aside>
+
+    <main class="page-main settings-main">
+
+        <header class="settings-header">
+            <div>
+                <h1>Settings ⚙️</h1>
+                <p>Customize your StudyMate experience.</p>
+            </div>
+
+            <div class="settings-account">
+                Welcome, <span id="accountName">Student</span>
+            </div>
+        </header>
+
+        <section class="settings-welcome">
+            <h2>Make StudyMate yours 💜</h2>
+            <p>Manage your preferences and create a study environment that works for you.</p>
+        </section>
+
+        <!-- PROFILE SETTINGS -->
+        <section class="settings-card">
+            <h2>👤 Profile Settings</h2>
+
+            <label for="displayName">Display Name</label>
+            <input
+                type="text"
+                id="displayName"
+                placeholder="Enter your name"
+            >
+
+            <button id="saveProfile">Save Profile</button>
+            <p id="profileMessage" class="settings-message"></p>
+        </section>
+
+        <!-- APPEARANCE -->
+        <section class="settings-card">
+            <h2>🎨 Appearance</h2>
+
+            <label for="themeSelect">Choose Theme</label>
+            <select id="themeSelect">
+                <option value="light">Light Theme</option>
+                <option value="dark">Dark Theme</option>
+            </select>
+
+            <button id="saveTheme">Apply Theme</button>
+        </section>
+
+        <!-- STUDY PREFERENCES -->
+        <section class="settings-card">
+            <h2>📚 Study Preferences</h2>
+
+            <label for="dailyGoal">Daily Study Goal (minutes)</label>
+            <input
+                type="number"
+                id="dailyGoal"
+                min="15"
+                max="720"
+                step="15"
+            >
+
+            <label for="breakDuration">Break Duration (minutes)</label>
+            <select id="breakDuration">
+                <option value="5">5 minutes</option>
+                <option value="10">10 minutes</option>
+                <option value="15">15 minutes</option>
+                <option value="20">20 minutes</option>
+            </select>
+
+            <button id="saveStudyPreferences">Save Preferences</button>
+            <p id="studyMessage" class="settings-message"></p>
+        </section>
+
+        <!-- NOTIFICATION PREFERENCES -->
+        <section class="settings-card">
+            <h2>🔔 Notification Preferences</h2>
+
+            <p class="settings-description">
+                Choose which automatic study reminders StudyMate should check.
+            </p>
+
+            <label class="settings-toggle">
+                <span>Study Reminder Preference</span>
+                <input type="checkbox" id="studyReminder">
+            </label>
+
+            <label class="settings-toggle">
+                <span>Task Deadline Reminders</span>
+                <input type="checkbox" id="goalReminder">
+            </label>
+
+            <button id="saveNotifications">Save Preferences</button>
+            <p id="notificationMessage" class="settings-message"></p>
+
+            <p class="settings-description">
+                To receive browser alerts, open the notification bell and select
+                "Enable Browser Notifications".
+            </p>
+        </section>
+
+        <!-- DATA MANAGEMENT -->
+        <section class="settings-card danger-zone">
+            <h2>⚠️ Data Management</h2>
+
+            <p>
+                Reset your locally stored StudyMate study data.
+                This cannot be undone.
+            </p>
+
+            <button id="resetData">Reset Study Data</button>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

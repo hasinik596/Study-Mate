@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Study Companion | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="healthy.css">
+
+    <script src="healthy.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <main class="page-main healthy-main">
+
+        <header class="healthy-header">
+            <div>
+                <p class="eyebrow">YOUR WELLBEING MATTERS</p>
+                <h1>Healthy Study Companion</h1>
+                <p class="subtitle">Build a balanced routine with small, healthy habits.</p>
+            </div>
+            <div class="healthy-header-icon">🌿</div>
+        </header>
+
+        <section class="healthy-banner">
+            <span>💜</span>
+            <p>Remember: productive studying also means taking breaks, getting enough rest and looking after yourself.</p>
+        </section>
+
+        <!-- Wellbeing Cards -->
+        <section class="wellbeing-grid">
+
+            <!-- Water Tracker -->
+            <div class="wellbeing-card">
+                <span class="wellbeing-icon">💧</span>
+                <h2>Water Tracker</h2>
+                <p>Keep track of the water you drink.</p>
+
+                <div class="water-count">
+                    <strong id="waterCount">0</strong>
+                    <span>glasses today</span>
+                </div>
+
+                <div class="water-buttons">
+                    <button id="addWater">+ Add glass</button>
+                    <button id="removeWater">− Remove</button>
+                </div>
+
+                <p class="small-note">
+                    Your daily target:
+                    <strong id="waterTarget">8</strong> glasses
+                </p>
+            </div>
+
+            <!-- Mood Check-in -->
+            <div class="wellbeing-card">
+                <span class="wellbeing-icon">😊</span>
+                <h2>Mood Check-in</h2>
+                <p>How are you feeling today?</p>
+
+                <div class="mood-options">
+                    <button class="mood-option" data-mood="Great" title="Great">😄</button>
+                    <button class="mood-option" data-mood="Good" title="Good">🙂</button>
+                    <button class="mood-option" data-mood="Okay" title="Okay">😐</button>
+                    <button class="mood-option" data-mood="Tired" title="Tired">😴</button>
+                    <button class="mood-option" data-mood="Stressed" title="Stressed">😟</button>
+                </div>
+
+                <p id="moodMessage" class="mood-message">
+                    Choose how you're feeling.
+                </p>
+            </div>
+
+            <!-- Energy Check-in -->
+            <div class="wellbeing-card">
+                <span class="wellbeing-icon">⚡</span>
+                <h2>Energy Check-in</h2>
+                <p>How is your energy level?</p>
+
+                <div class="energy-options">
+                    <button data-energy="Low">Low</button>
+                    <button data-energy="Medium">Medium</button>
+                    <button data-energy="High">High</button>
+                </div>
+
+                <p id="energyMessage" class="mood-message">
+                    Select your energy level.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Study Break Planner -->
+        <section class="break-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Study Break Planner</h2>
+                    <p>Choose a short break and give yourself time to recharge.</p>
+                </div>
+                <span>⏰</span>
+            </div>
+
+            <div class="break-content">
+
+                <div class="break-timer">
+                    <p id="breakLabel">Your break timer</p>
+                    <h3 id="breakDisplay">05:00</h3>
+
+                    <div class="break-buttons">
+                        <button id="startBreak">Start Break</button>
+                        <button id="pauseBreak">Pause</button>
+                        <button id="resetBreak">Reset</button>
+                    </div>
+                </div>
+
+                <div class="break-activities">
+                    <h3>Ideas for your break</h3>
+
+                    <div class="activity-item">
+                        <span>🚶</span>
+                        <p>Walk around for a few minutes.</p>
+                    </div>
+
+                    <div class="activity-item">
+                        <span>👀</span>
+                        <p>Look away from your screen and rest your eyes.</p>
+                    </div>
+
+                    <div class="activity-item">
+                        <span>🧘</span>
+                        <p>Relax your shoulders and take a few comfortable breaths.</p>
+                    </div>
+
+                    <div class="activity-item">
+                        <span>🥤</span>
+                        <p>Have some water or a light snack if you're hungry.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Daily Healthy Habits -->
+        <section class="habits-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Daily Healthy Habits</h2>
+                    <p>Tick the habits you've completed today.</p>
+                </div>
+                <span>🌱</span>
+            </div>
+
+            <div id="habitList" class="habit-list">
+
+                <label class="habit-item">
+                    <input type="checkbox" data-habit="water">
+                    <span>Drink water throughout the day</span>
+                </label>
+
+                <label class="habit-item">
+                    <input type="checkbox" data-habit="breaks">
+                    <span>Take regular study breaks</span>
+                </label>
+
+                <label class="habit-item">
+                    <input type="checkbox" data-habit="eyes">
+                    <span>Give my eyes regular screen breaks</span>
+                </label>
+
+                <label class="habit-item">
+                    <input type="checkbox" data-habit="movement">
+                    <span>Include some comfortable movement</span>
+                </label>
+
+                <label class="habit-item">
+                    <input type="checkbox" data-habit="sleep">
+                    <span>Make time for enough sleep</span>
+                </label>
+
+                <label class="habit-item">
+                    <input type="checkbox" data-habit="rest">
+                    <span>Give myself time to relax</span>
+                </label>
+
+            </div>
+
+            <div class="habit-progress">
+
+                <div class="habit-progress-heading">
+                    <span>Daily habit progress</span>
+                    <strong id="habitProgressText">0 / 6</strong>
+                </div>
+
+                <div class="habit-progress-track">
+                    <div id="habitProgressBar"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer Reminder -->
+        <section class="healthy-footer">
+            <span>💜</span>
+            <div>
+                <h3>A gentle reminder</h3>
+                <p>You don't have to be productive every minute. Rest is part of a balanced routine, too.</p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

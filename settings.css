@@ -1,0 +1,12 @@
+
+.settings-description {
+    color: #81778e;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+body.dark-theme .settings-description {
+    color: #c5b8d6;
+}
+

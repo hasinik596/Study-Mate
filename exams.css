@@ -1,0 +1,242 @@
+
+.exams-main {
+    padding: 35px;
+    min-height: 100vh;
+    background: #f7f5fb;
+    color: #352b45;
+}
+
+.exams-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.exams-header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.exams-header p,
+.add-exam-section > p,
+.exam-list-section > p {
+    color: #81778e;
+}
+
+.exams-account {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+}
+
+.exam-welcome {
+    padding: 30px;
+    border-radius: 17px;
+    background: linear-gradient(135deg, #8f6abd, #b08bd7);
+    color: white;
+    margin-bottom: 22px;
+}
+
+.exam-welcome h2 {
+    margin-bottom: 8px;
+    font-size: 25px;
+}
+
+.exam-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.exam-stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(50, 35, 75, 0.05);
+}
+
+.exam-stat-card span {
+    font-size: 27px;
+}
+
+.exam-stat-card h3 {
+    color: #8968bd;
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.exam-stat-card p {
+    color: #81778e;
+    font-size: 14px;
+}
+
+.add-exam-section,
+.exam-list-section {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(50, 35, 75, 0.05);
+}
+
+.add-exam-section h2,
+.exam-list-section h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+#examForm {
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#examForm label {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+#examForm input,
+#examForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5deef;
+    border-radius: 9px;
+    font: inherit;
+    color: #352b45;
+}
+
+#examForm textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+#examForm button {
+    padding: 13px;
+    border: none;
+    border-radius: 9px;
+    background: #8968bd;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.exam-card {
+    border: 1px solid #eee8f5;
+    border-radius: 13px;
+    padding: 20px;
+    margin-top: 18px;
+}
+
+.exam-card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.exam-card h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.exam-subject {
+    color: #81778e;
+    margin-bottom: 12px;
+}
+
+.exam-countdown {
+    background: #f1ebfa;
+    color: #72519f;
+    padding: 8px 12px;
+    border-radius: 9px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.exam-progress-text {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 15px 0 8px;
+    font-size: 14px;
+}
+
+.exam-progress-track {
+    height: 9px;
+    background: #eee8f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.exam-progress-fill {
+    height: 100%;
+    background: #9674c4;
+    border-radius: 20px;
+}
+
+.exam-topic {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1edf5;
+}
+
+.exam-topic input {
+    accent-color: #8968bd;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.exam-topic span {
+    overflow-wrap: anywhere;
+}
+
+.exam-topic.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.delete-exam {
+    margin-top: 15px;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #fcebed;
+    color: #b34e5b;
+    cursor: pointer;
+}
+
+.no-exams {
+    padding: 25px 0;
+    color: #81778e;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .exams-main {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .exams-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .exam-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .exam-card-header {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,129 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="assistant.css">
+
+    <script src="assistant.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <!-- Main Content -->
+    <main class="page-main assistant-main">
+
+        <header class="assistant-header">
+            <div>
+                <h1>AI Study Assistant 🤖</h1>
+                <p>Your personal companion for smarter learning.</p>
+            </div>
+
+            <div class="assistant-account">
+                Welcome, <span id="accountName">Student</span>
+            </div>
+        </header>
+
+        <section class="assistant-welcome">
+            <div class="assistant-robot">🤖</div>
+            <h2>How can I help you study today?</h2>
+            <p>Ask a question, explore a topic or plan your revision.</p>
+        </section>
+
+        <section class="assistant-tools">
+            <h2>Quick Study Tools</h2>
+
+            <div class="assistant-tool-grid">
+
+                <button class="assistant-tool" data-prompt="Explain a difficult topic in simple English.">
+                    <span>📖</span>
+                    <strong>Explain a Topic</strong>
+                    <small>Understand difficult concepts</small>
+                </button>
+
+                <button class="assistant-tool" data-prompt="Help me create a revision plan for my exams.">
+                    <span>📅</span>
+                    <strong>Revision Planner</strong>
+                    <small>Organize your study time</small>
+                </button>
+
+                <button class="assistant-tool" data-prompt="Create practice questions for my subject.">
+                    <span>📝</span>
+                    <strong>Practice Questions</strong>
+                    <small>Test your understanding</small>
+                </button>
+
+                <button class="assistant-tool" data-prompt="Give me effective study tips and techniques.">
+                    <span>💡</span>
+                    <strong>Study Tips</strong>
+                    <small>Improve your study habits</small>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="chat-section">
+
+            <div class="chat-heading">
+                <div>
+                    <h2>StudyMate Chat</h2>
+                    <p>Ask anything related to your learning.</p>
+                </div>
+
+                <button id="clearChat">Clear Chat</button>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="chat-message assistant-message">
+                    <span class="message-avatar">🤖</span>
+
+                    <div class="message-content">
+                        Hello! I'm your StudyMate assistant. Choose a quick tool or type a study question to get started.
+                    </div>
+                </div>
+
+            </div>
+
+            <form id="chatForm" class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Type your study question..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">Send ➤</button>
+
+            </form>
+
+            <p class="chat-note">
+                Preview mode: this interface uses sample responses, not a live AI service.
+            </p>
+
+        </section>
+
+        <section class="assistant-tip">
+            <h2>Study Smarter 💜</h2>
+            <p>Try asking focused questions. For example: "Explain BFS with a simple example."</p>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

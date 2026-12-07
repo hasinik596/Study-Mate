@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate | Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+    <script src="script.js" defer></script>
+    <script src="dashboard.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar"></aside>
+
+    <!-- MAIN DASHBOARD -->
+    <main class="main-content">
+
+        <!-- WELCOME HEADER -->
+        <header class="dashboard-header">
+
+            <div class="account-area">
+                <span id="accountName" class="account-name">
+                    👤 Student
+                </span>
+            </div>
+
+            <h1>Welcome to StudyMate! 👋</h1>
+
+            <p>
+                Your personal space to plan, focus and achieve your study goals.
+            </p>
+
+        </header>
+
+
+        <!-- STUDY OVERVIEW -->
+        <section class="dashboard-overview">
+
+            <h2>📊 Your Study Overview</h2>
+
+            <div class="dashboard-stat-grid">
+
+                <div class="dashboard-stat-card">
+                    <p>📚 My Subjects</p>
+                    <h3 id="dashboardSubjects">0</h3>
+                </div>
+
+                <div class="dashboard-stat-card">
+                    <p>⏳ Pending Tasks</p>
+                    <h3 id="dashboardPending">0</h3>
+                </div>
+
+                <div class="dashboard-stat-card">
+                    <p>✅ Completed Tasks</p>
+                    <h3 id="dashboardCompleted">0</h3>
+                </div>
+
+                <div class="dashboard-stat-card">
+                    <p>🎯 Focus Sessions</p>
+                    <h3 id="dashboardSessions">0</h3>
+                </div>
+
+                <div class="dashboard-stat-card">
+                    <p>🔥 Current Study Streak</p>
+                    <h3 id="dashboardStreak">0 Days</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REWARDS SECTION -->
+        <section class="card rewards-card">
+
+            <h2>🏆 My Rewards</h2>
+
+            <div class="reward-stats">
+
+                <div>
+                    <h3 id="rewardPoints">0 ⭐</h3>
+                    <p>Total Points</p>
+                </div>
+
+                <div>
+                    <h3 id="rewardSessions">0</h3>
+                    <p>Focus Sessions</p>
+                </div>
+
+                <div>
+                    <h3 id="rewardBadges">0</h3>
+                    <p>Badges Earned</p>
+                </div>
+
+            </div>
+
+            <h3>My Badges</h3>
+
+            <div id="badgeCollection" class="badge-collection">
+                Complete a focus session to earn your first badge!
+            </div>
+
+        </section>
+
+
+        <!-- QUICK ACCESS CARDS -->
+        <section class="dashboard-cards">
+
+            <a href="schedule.html" class="card dashboard-card">
+                <h2>📅 My Schedule</h2>
+                <p>
+                    Plan your study hours and create your daily timetable.
+                </p>
+                <span>Plan your day →</span>
+            </a>
+
+            <a href="subjects.html" class="card dashboard-card">
+                <h2>📖 My Subjects</h2>
+                <p>
+                    Add subjects, track chapters and monitor your progress.
+                </p>
+                <span>View subjects →</span>
+            </a>
+
+            <a href="focus.html" class="card dashboard-card">
+                <h2>🎯 Focus Zone</h2>
+                <p>
+                    Use the focus timer and work without distractions.
+                </p>
+                <span>Start focusing →</span>
+            </a>
+
+            <a href="goals.html" class="card dashboard-card">
+                <h2>✅ Goals & Tasks</h2>
+                <p>
+                    Set your goals, manage tasks and track completed work.
+                </p>
+                <span>View goals →</span>
+            </a>
+
+            <a href="analytics.html" class="card dashboard-card">
+                <h2>📊 Analytics</h2>
+                <p>
+                    Review your study progress and see how far you've come.
+                </p>
+                <span>View analytics →</span>
+            </a>
+
+        </section>
+
+
+        <!-- MOTIVATION SECTION -->
+        <section class="card motivation-card">
+
+            <h2>💜 A Little Motivation</h2>
+
+            <p>
+                Small progress every day adds up to big results.
+                Stay consistent, believe in yourself and keep going!
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

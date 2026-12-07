@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procrastination Insights | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="insights.css">
+
+    <script src="insights.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <main class="page-main insights-main">
+
+        <header class="insights-header">
+            <div>
+                <p class="eyebrow">UNDERSTAND YOUR STUDY HABITS</p>
+                <h1>Procrastination Insights</h1>
+                <p class="subtitle">
+                    Understand your progress and find ways to study more consistently.
+                </p>
+            </div>
+            <div class="insights-header-icon">🧠</div>
+        </header>
+
+        <!-- Insights Banner -->
+        <section class="insights-banner">
+            <span>💜</span>
+            <p>
+                Progress matters more than perfection. Use these insights
+                to understand what needs your attention.
+            </p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="insights-stats">
+
+            <div class="insight-stat-card">
+                <span>📋</span>
+                <div>
+                    <h2 id="insightTotal">0</h2>
+                    <p>Total Tasks</p>
+                </div>
+            </div>
+
+            <div class="insight-stat-card">
+                <span>⏳</span>
+                <div>
+                    <h2 id="insightPending">0</h2>
+                    <p>Pending Tasks</p>
+                </div>
+            </div>
+
+            <div class="insight-stat-card">
+                <span>✅</span>
+                <div>
+                    <h2 id="insightCompleted">0</h2>
+                    <p>Completed Tasks</p>
+                </div>
+            </div>
+
+            <div class="insight-stat-card">
+                <span>⚠️</span>
+                <div>
+                    <h2 id="insightOverdue">0</h2>
+                    <p>Overdue Tasks</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Completion Progress -->
+        <section class="insight-progress-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your Completion Rate</h2>
+                    <p>How much of your planned work have you completed?</p>
+                </div>
+                <span>📈</span>
+            </div>
+
+            <div class="completion-details">
+                <strong id="completionPercentage">0%</strong>
+                <span id="completionCount">0 of 0 tasks completed</span>
+            </div>
+
+            <div class="completion-track">
+                <div id="completionBar"></div>
+            </div>
+
+        </section>
+
+        <!-- Attention and Suggestions -->
+        <section class="insight-content-grid">
+
+            <div class="attention-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Needs Your Attention</h2>
+                        <p>Tasks that are still waiting for you.</p>
+                    </div>
+                    <span>🎯</span>
+                </div>
+
+                <div id="attentionList">
+                    <p class="insight-empty">No tasks to display yet.</p>
+                </div>
+
+            </div>
+
+            <div class="suggestions-card">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Study Suggestions</h2>
+                        <p>Small steps to improve consistency.</p>
+                    </div>
+                    <span>💡</span>
+                </div>
+
+                <div id="suggestionList"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Study Summary -->
+        <section class="insight-summary-card">
+
+            <div class="summary-icon">🌱</div>
+
+            <div>
+                <h2>Your Study Summary</h2>
+                <p id="studySummary">
+                    Add tasks and revision topics to see your study summary.
+                </p>
+            </div>
+
+        </section>
+
+        <p class="insight-disclaimer">
+            These insights are calculated from tasks and revision topics saved
+            in StudyMate on this browser. They are estimates, not a diagnosis
+            or a measure of your ability.
+        </p>
+
+    </main>
+</div>
+
+</body>
+</html>
+

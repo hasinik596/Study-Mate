@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Tracker | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="grades.css">
+
+    <script src="grades.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <main class="page-main grades-main">
+
+        <header class="grades-header">
+            <div>
+                <p class="eyebrow">YOUR ACADEMIC PERFORMANCE</p>
+                <h1>Grade & GPA Tracker</h1>
+                <p class="subtitle">Keep track of your marks and celebrate your progress.</p>
+            </div>
+            <div class="grades-header-icon">🎓</div>
+        </header>
+
+        <!-- Grade Statistics -->
+        <section class="grades-stats">
+
+            <div class="grade-stat-card">
+                <span>📚</span>
+                <div>
+                    <h2 id="gradeSubjectCount">0</h2>
+                    <p>Subjects</p>
+                </div>
+            </div>
+
+            <div class="grade-stat-card">
+                <span>📊</span>
+                <div>
+                    <h2 id="gradeAverage">0%</h2>
+                    <p>Average Percentage</p>
+                </div>
+            </div>
+
+            <div class="grade-stat-card">
+                <span>🏆</span>
+                <div>
+                    <h2 id="gradeBest">--</h2>
+                    <p>Best Subject</p>
+                </div>
+            </div>
+
+            <div class="grade-stat-card">
+                <span>⭐</span>
+                <div>
+                    <h2 id="gradeGPA">0.0</h2>
+                    <p>Estimated GPA / 10</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Add Subject Marks -->
+        <section class="grade-form-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Add Subject Marks</h2>
+                    <p>Enter the marks you received in each subject.</p>
+                </div>
+                <span>📝</span>
+            </div>
+
+            <form id="gradeForm">
+
+                <div class="grade-form-grid">
+
+                    <div class="grade-field">
+                        <label for="gradeSubject">Subject Name</label>
+                        <input
+                            type="text"
+                            id="gradeSubject"
+                            placeholder="Example: Mathematics"
+                            required
+                        >
+                    </div>
+
+                    <div class="grade-field">
+                        <label for="gradeObtained">Marks Obtained</label>
+                        <input
+                            type="number"
+                            id="gradeObtained"
+                            placeholder="Example: 85"
+                            min="0"
+                            step="any"
+                            required
+                        >
+                    </div>
+
+                    <div class="grade-field">
+                        <label for="gradeMaximum">Maximum Marks</label>
+                        <input
+                            type="number"
+                            id="gradeMaximum"
+                            placeholder="Example: 100"
+                            min="0.01"
+                            step="any"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" class="grade-add-btn">
+                    + Add Subject
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Subject Performance -->
+        <section class="grade-table-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Subject Performance</h2>
+                    <p>Your marks and grades at a glance.</p>
+                </div>
+                <span>📈</span>
+            </div>
+
+            <div class="grade-table-wrapper">
+
+                <table class="grade-table">
+
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="gradeTableBody">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div id="gradeEmpty" class="grade-empty">
+                <span>📖</span>
+                <h3>No marks added yet</h3>
+                <p>Add your first subject to see your performance.</p>
+            </div>
+
+        </section>
+
+        <!-- Performance Insight -->
+        <section class="grade-insight-card">
+
+            <span>💡</span>
+
+            <div>
+                <h2>Performance Insight</h2>
+                <p id="gradeInsight">
+                    Add your subject marks to see your academic performance.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

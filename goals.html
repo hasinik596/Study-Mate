@@ -1,0 +1,90 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Goals & Tasks | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="sidebar.css">
+
+    <script src="script.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SHARED SIDEBAR -->
+    <aside class="sidebar"></aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <div class="account-area">
+                <span id="accountName" class="account-name">
+                    👤 Student
+                </span>
+            </div>
+
+            <h1>✅ Goals & Tasks</h1>
+
+            <p>
+                Set your goals, manage your tasks and celebrate your progress.
+            </p>
+
+        </header>
+
+        <!-- ADD NEW TASK -->
+        <section class="planner-box">
+
+            <h2>Add a New Task</h2>
+
+            <form id="goalForm">
+
+                <label for="goalName">Task Name</label>
+
+                <input
+                    type="text"
+                    id="goalName"
+                    placeholder="Example: Complete Python assignment"
+                    required
+                >
+
+                <label for="goalDate">Deadline</label>
+
+                <input
+                    type="date"
+                    id="goalDate"
+                    required
+                >
+
+                <button type="submit">
+                    Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- TASK LIST -->
+        <section class="schedule-result">
+
+            <h2>📋 Your Goals & Tasks</h2>
+
+            <div id="goalList">
+                No tasks added yet.
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

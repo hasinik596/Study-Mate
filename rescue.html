@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Rescue Mode | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="rescue.css">
+</head>
+<body>
+
+<div class="page-layout">
+    <aside class="sidebar"></aside>
+
+    <main class="page-main rescue-main">
+
+        <header class="rescue-header">
+            <div>
+                <p class="eyebrow">YOUR EXAM PREPARATION PARTNER</p>
+                <h1>Exam Rescue Mode</h1>
+                <p class="subtitle">Make a focused revision plan and use your remaining study time wisely.</p>
+            </div>
+            <div class="rescue-header-icon">🚨</div>
+        </header>
+
+        <section class="rescue-notice">
+            <span>💡</span>
+            <p>Don't panic about the syllabus. Break it into smaller topics, prioritize important areas and work through them one at a time.</p>
+        </section>
+
+        <section class="exam-create-card">
+            <div class="section-heading">
+                <div>
+                    <h2>Set Up Your Exam</h2>
+                    <p>Enter your exam details to begin your revision plan.</p>
+                </div>
+                <span>📝</span>
+            </div>
+
+            <form id="rescueExamForm">
+                <div class="rescue-form-grid">
+                    <div class="form-group">
+                        <label for="rescueExamName">Exam Name</label>
+                        <input type="text" id="rescueExamName" placeholder="Example: Semester Examination" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rescueSubject">Subject</label>
+                        <input type="text" id="rescueSubject" placeholder="Example: Artificial Intelligence" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rescueExamDate">Exam Date</label>
+                        <input type="date" id="rescueExamDate" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="rescue-primary-btn">Create Exam Plan</button>
+            </form>
+        </section>
+
+        <section class="exam-overview-card">
+            <div class="exam-overview-top">
+                <div>
+                    <span class="overview-label">CURRENT EXAM</span>
+                    <h2 id="currentExamName">No exam selected</h2>
+                    <p id="currentExamSubject">Add an exam to begin.</p>
+                </div>
+                <div class="countdown-box">
+                    <strong id="countdownNumber">--</strong>
+                    <span id="countdownLabel">Days left</span>
+                </div>
+            </div>
+
+            <div class="exam-progress-heading">
+                <span>Revision Progress</span>
+                <strong id="rescueProgressText">0%</strong>
+            </div>
+
+            <div class="rescue-progress-track">
+                <div id="rescueProgressBar"></div>
+            </div>
+
+            <p id="examDateText" class="exam-date-text">Your exam date will appear here.</p>
+        </section>
+
+        <div class="rescue-grid">
+
+            <section class="topics-card">
+                <div class="section-heading">
+                    <div>
+                        <h2>Revision Checklist</h2>
+                        <p>Add topics and mark them as revised.</p>
+                    </div>
+                    <span>📚</span>
+                </div>
+
+                <form id="rescueTopicForm">
+                    <div class="form-group">
+                        <label for="rescueTopicName">Topic Name</label>
+                        <input type="text" id="rescueTopicName" placeholder="Enter a topic" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rescuePriority">Priority</label>
+                        <select id="rescuePriority">
+                            <option value="high">High Priority</option>
+                            <option value="medium" selected>Medium Priority</option>
+                            <option value="low">Low Priority</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="rescue-primary-btn">Add Topic</button>
+                </form>
+
+                <div id="rescueTopicList" class="rescue-topic-list">
+                    <p class="empty-message">Your revision topics will appear here.</p>
+                </div>
+            </section>
+
+            <section class="strategy-card">
+                <div class="section-heading">
+                    <div>
+                        <h2>Rescue Strategy</h2>
+                        <p>A suggested approach based on your exam date.</p>
+                    </div>
+                    <span>🧠</span>
+                </div>
+
+                <div id="rescueStrategy" class="strategy-content">
+                    <div class="strategy-icon">📅</div>
+                    <h3>Waiting for your exam details</h3>
+                    <p>Add an exam to receive a revision strategy.</p>
+                </div>
+            </section>
+
+        </div>
+
+        <section class="rescue-tips-card">
+            <div class="section-heading">
+                <div>
+                    <h2>Quick Exam Tips</h2>
+                    <p>Small habits that can make revision more effective.</p>
+                </div>
+                <span>✨</span>
+            </div>
+
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <span>1</span>
+                    <div>
+                        <strong>Start with priorities</strong>
+                        <p>Begin with topics you find difficult or important.</p>
+                    </div>
+                </div>
+
+                <div class="tip-item">
+                    <span>2</span>
+                    <div>
+                        <strong>Use active recall</strong>
+                        <p>Try answering questions without looking at your notes.</p>
+                    </div>
+                </div>
+
+                <div class="tip-item">
+                    <span>3</span>
+                    <div>
+                        <strong>Take short breaks</strong>
+                        <p>Give yourself time to rest between study sessions.</p>
+                    </div>
+                </div>
+
+                <div class="tip-item">
+                    <span>4</span>
+                    <div>
+                        <strong>Get enough sleep</strong>
+                        <p>Rest helps you stay focused and remember what you learn.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="rescue.js"></script>
+<script src="sidebar.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

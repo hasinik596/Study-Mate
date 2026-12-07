@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Preparation | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="exams.css">
+
+    <script src="exams.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+<div class="page-layout">
+
+    <!-- Shared Sidebar -->
+    <aside class="sidebar"></aside>
+
+    <!-- Main Content -->
+    <main class="page-main exams-main">
+
+        <header class="exams-header">
+            <div>
+                <h1>Exam Preparation 🎓</h1>
+                <p>Plan your revision, track your topics and prepare with confidence.</p>
+            </div>
+
+            <div class="exams-account">
+                Welcome, <span id="accountName">Student</span>
+            </div>
+        </header>
+
+        <section class="exam-welcome">
+            <h2>Your exams, your plan!</h2>
+            <p>Break your preparation into smaller steps and keep track of your progress.</p>
+        </section>
+
+        <section class="exam-stats">
+
+            <div class="exam-stat-card">
+                <span>📚</span>
+                <h3 id="totalExams">0</h3>
+                <p>Total Exams</p>
+            </div>
+
+            <div class="exam-stat-card">
+                <span>📝</span>
+                <h3 id="totalTopics">0</h3>
+                <p>Total Topics</p>
+            </div>
+
+            <div class="exam-stat-card">
+                <span>✅</span>
+                <h3 id="completedTopics">0</h3>
+                <p>Topics Completed</p>
+            </div>
+
+        </section>
+
+        <section class="add-exam-section">
+            <h2>+ Add an Exam</h2>
+            <p>Enter your exam details and the topics you need to revise.</p>
+
+            <form id="examForm">
+
+                <label for="examName">Exam Name</label>
+                <input
+                    type="text"
+                    id="examName"
+                    placeholder="Example: Semester Examination"
+                    required
+                >
+
+                <label for="examSubject">Subject</label>
+                <input
+                    type="text"
+                    id="examSubject"
+                    placeholder="Example: Artificial Intelligence"
+                    required
+                >
+
+                <label for="examDate">Exam Date</label>
+                <input type="date" id="examDate" required>
+
+                <label for="examTopics">Revision Topics</label>
+                <textarea
+                    id="examTopics"
+                    placeholder="Enter topics separated by commas. Example: Agents, Search Algorithms, Planning"
+                    required
+                ></textarea>
+
+                <button type="submit">Add Exam</button>
+
+            </form>
+        </section>
+
+        <section class="exam-list-section">
+            <h2>My Upcoming Exams</h2>
+            <p>Keep an eye on your exam dates and revision progress.</p>
+
+            <div id="examList"></div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Focus Zone | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="sidebar.css">
+
+    <script src="script.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+    <!-- SHARED SIDEBAR -->
+    <aside class="sidebar"></aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <div class="account-area">
+                <span id="accountName" class="account-name">
+                    👤 Student
+                </span>
+            </div>
+
+            <h1>🎯 Focus Zone</h1>
+
+            <p>
+                Stay focused, avoid distractions and make every minute count.
+            </p>
+
+        </header>
+
+        <!-- FOCUS TIMER -->
+        <section class="planner-box">
+
+            <h2>Choose Your Focus Session</h2>
+
+            <div class="timer-options">
+
+                <button type="button"
+                    class="timer-option selected"
+                    data-time="25">
+                    25 Minutes
+                </button>
+
+                <button type="button"
+                    class="timer-option"
+                    data-time="45">
+                    45 Minutes
+                </button>
+
+                <button type="button"
+                    class="timer-option"
+                    data-time="60">
+                    60 Minutes
+                </button>
+
+                <button type="button"
+                    class="timer-option"
+                    data-time="5">
+                    5 Minute Break
+                </button>
+
+            </div>
+
+            <div class="timer-container">
+
+                <h1 id="timer">25:00</h1>
+
+                <p id="focusMessage">
+                    Your focus session is ready!
+                </p>
+
+                <div class="timer-controls">
+
+                    <button type="button" id="startTimer">
+                        Start
+                    </button>
+
+                    <button type="button" id="pauseTimer">
+                        Pause
+                    </button>
+
+                    <button type="button" id="resetTimer">
+                        Reset
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOCUS PROGRESS -->
+        <section class="schedule-result">
+
+            <h2>🏆 Your Focus Progress</h2>
+
+            <p>
+                Completed Focus Sessions:
+                <strong id="completedSessions">0</strong>
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+

@@ -1,0 +1,380 @@
+
+.weak-main {
+    padding: 35px;
+    max-width: 1500px;
+}
+
+.weak-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #8b70c8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.weak-header h1 {
+    color: #352b45;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #81788d;
+    font-size: 14px;
+}
+
+.header-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+    background: #eee7ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.weak-banner {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: #f0edff;
+    color: #65558a;
+    padding: 15px 18px;
+    border-radius: 13px;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.weak-banner span {
+    font-size: 18px;
+}
+
+.weak-banner p {
+    margin: 0;
+}
+
+.weak-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #eee9f5;
+    border-radius: 15px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    box-shadow: 0 5px 20px rgba(67, 48, 94, 0.04);
+}
+
+.stat-card > span {
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    background: #f2edff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.stat-card h2 {
+    color: #554271;
+    font-size: 22px;
+}
+
+.stat-card p {
+    color: #968da1;
+    font-size: 11px;
+}
+
+.add-topic-card,
+.analysis-section,
+.revision-card {
+    background: white;
+    border: 1px solid #eee9f5;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(67, 48, 94, 0.04);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    color: #392e4a;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    color: #91899b;
+    font-size: 13px;
+}
+
+.section-heading > span {
+    font-size: 25px;
+}
+
+.topic-form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #51465f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #e5deef;
+    border-radius: 10px;
+    background: #fcfbff;
+    color: #392e4a;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #9b82d5;
+}
+
+.primary-btn {
+    background: #8064bd;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: #6d51a9;
+}
+
+#topicFilter {
+    border: 1px solid #e5deef;
+    background: #fcfbff;
+    color: #65558a;
+    border-radius: 9px;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.topic-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.topic-card {
+    border: 1px solid #eee9f5;
+    background: #fcfbfe;
+    border-radius: 13px;
+    padding: 17px;
+}
+
+.topic-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.topic-card h3 {
+    color: #493d5a;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.topic-card small {
+    color: #968da1;
+    font-size: 12px;
+}
+
+.topic-score {
+    color: #604c85;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.score-track {
+    height: 8px;
+    background: #eee9f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.score-fill {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.topic-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.topic-status {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+.status-weak {
+    background: #fff0ee;
+    color: #c16d60;
+}
+
+.status-average {
+    background: #fff6e7;
+    color: #b48742;
+}
+
+.status-strong {
+    background: #eaf7ee;
+    color: #4c9663;
+}
+
+.delete-topic {
+    border: none;
+    background: transparent;
+    color: #b16c7c;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.revision-item {
+    display: flex;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 11px;
+    background: #f8f5fd;
+    margin-bottom: 10px;
+}
+
+.revision-item:last-child {
+    margin-bottom: 0;
+}
+
+.revision-item > span {
+    font-size: 20px;
+}
+
+.revision-item strong {
+    display: block;
+    color: #594773;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.revision-item p {
+    color: #8d829b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 35px 15px;
+    color: #a198ad;
+}
+
+.empty-state > span {
+    font-size: 35px;
+}
+
+.empty-state h3 {
+    color: #665878;
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.empty-state p,
+.empty-state-text {
+    color: #a198ad;
+    font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+    .weak-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .topic-form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .weak-main {
+        padding: 24px 16px;
+    }
+
+    .weak-header h1 {
+        font-size: 24px;
+    }
+
+    .header-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .weak-stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .topic-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .add-topic-card,
+    .analysis-section,
+    .revision-card {
+        padding: 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+    }
+
+    #topicFilter {
+        max-width: 125px;
+    }
+}

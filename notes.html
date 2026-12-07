@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notes & Resources | StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="notes.css">
+
+    <script src="notes.js" defer></script>
+    <script src="sidebar.js" defer></script>
+    <script src="auth.js" defer></script>
+</head>
+
+<body>
+
+    <div class="page-layout">
+
+        <!-- SHARED SIDEBAR -->
+        <aside class="sidebar"></aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="page-main notes-main">
+
+            <header class="notes-header">
+
+                <div>
+                    <h1>Notes & Resources 📝</h1>
+                    <p>
+                        Keep all your important study materials in one place.
+                    </p>
+                </div>
+
+                <div class="notes-account">
+                    Welcome, <span id="accountName">Student</span>
+                </div>
+
+            </header>
+
+            <!-- NOTES STATISTICS -->
+            <section class="notes-stats">
+
+                <div class="notes-stat-card">
+                    <h3 id="totalNotes">0</h3>
+                    <p>Total Notes</p>
+                </div>
+
+                <div class="notes-stat-card">
+                    <h3 id="totalSubjects">0</h3>
+                    <p>Subjects Covered</p>
+                </div>
+
+            </section>
+
+            <!-- CREATE NOTE -->
+            <section class="notes-editor">
+
+                <h2>Create a New Note</h2>
+
+                <form id="notesForm">
+
+                    <label for="noteTitle">Note Title</label>
+
+                    <input
+                        type="text"
+                        id="noteTitle"
+                        placeholder="Example: Introduction to DBMS"
+                        required
+                    >
+
+                    <label for="noteSubject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="noteSubject"
+                        placeholder="Example: Database Management"
+                        required
+                    >
+
+                    <label for="noteContent">Your Notes</label>
+
+                    <textarea
+                        id="noteContent"
+                        rows="7"
+                        placeholder="Write your important points here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="save-note-btn">
+                        + Save Note
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- SAVED NOTES -->
+            <section class="saved-notes">
+
+                <div class="saved-notes-header">
+
+                    <div>
+                        <h2>Your Saved Notes</h2>
+                        <p>Search and revisit your study materials.</p>
+                    </div>
+
+                    <input
+                        type="search"
+                        id="searchNotes"
+                        placeholder="Search notes..."
+                    >
+
+                </div>
+
+                <div id="notesList" class="notes-grid">
+                    <p class="empty-notes">
+                        No notes saved yet. Create your first note!
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
+
