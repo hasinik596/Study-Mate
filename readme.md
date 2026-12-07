@@ -156,3 +156,12 @@ The objective of StudyMate is to provide students with a convenient digital envi
 **Developed Using:** HTML, CSS and JavaScript
 
 **Development Environment:** Visual Studio Code
+## 👩‍💻 Developer
+
+**Created and Developed by:** Chandra Hasini Kandikonda
+
+StudyMate is a student productivity project designed to make studying, planning, and managing academic goals easier.
+
+**Project:** StudyMate – Student Productivity Platform
+
+*Plan Better. Focus Better. Achieve More.*
